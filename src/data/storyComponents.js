@@ -9,6 +9,7 @@ const storyComponents = {
   'bundestag-sprache':   lazy(() => import('../pages/stories/BundestagSpracheStory.jsx')),
   'landtag-sprache':      lazy(() => import('../pages/stories/LandtagSpracheStory.jsx')),
   'nachrichten-quellen':  lazy(() => import('../pages/stories/NachrichtenQuellenStory.jsx')),
+  'solana-achtzehn':      lazy(() => import('../pages/stories/SolanaStory.jsx')),
   'vergleich-frankreich-deutschland': lazy(() => import('../pages/stories/VergleichFrankreichDeutschlandStory.jsx')),
 }
 

@@ -2,7 +2,7 @@
 
 Redaktionelle Datenvisualisierungs-Showcase. Kein Bezug zu wer-wird-diplomatin.
 
-**Lokal:** `/Users/raffaelruppert/Desktop/datengeschichten`
+**Lokal:** `/Users/raffaelruppert/Desktop/Coding 2026/datengeschichten`
 **GitHub:** https://github.com/raffirupp/datengeschichten (öffentlich)
 **Vercel:** Auto-Deploy bei Push auf `main`
 
@@ -53,6 +53,7 @@ Rohdaten immer nach `data-prep/raw/`, nie nach `src/`. Skripte in `data-prep/bui
 | build-laender-governments.mjs | data:laender | Wikidata SPARQL |
 | build-laender-geo.mjs | data:laender-geo | GISCO NUTS-1 |
 | build-gdelt-signal.mjs | data:gdelt | GDELT Doc API |
+| build-solana.mjs | data:solana | Solana JSON-RPC (getEpochInfo, getVoteAccounts) |
 
 ### CPP-BT (Bundestagsreden)
 

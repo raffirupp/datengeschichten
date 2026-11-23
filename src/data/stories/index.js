@@ -74,6 +74,15 @@ const stories = [
     status: 'experiment',
     isNew: true,
   },
+  {
+    key: 'solana-achtzehn',
+    title: 'Achtzehn genügen',
+    teaser: 'Die Solana-Blockchain hat 685 Validatoren. Achtzehn davon könnten sich absprechen und das Netz anhalten — und die übliche Leistungskennzahl misst in Wahrheit nur Größe.',
+    category: 'Labor',
+    kicker: 'Labor · Blockchain',
+    status: 'live',
+    isNew: true,
+  },
 ]
 
 export default stories

@@ -171,6 +171,31 @@ const werkstatt = [
       'Die Auswertung zeigt Rohhäufigkeiten, keine redaktionelle Gewichtung. Ob eine Domain "wichtig" ist, lässt sich daraus nicht ablesen.',
     ],
   },
+  {
+    id: 'solana-achtzehn',
+    title: 'Achtzehn genügen',
+    storyKey: 'solana-achtzehn',
+    summary: 'Wie konzentriert die Solana-Blockchain wirklich ist — und warum die übliche Leistungskennzahl die falsche Frage beantwortet.',
+    sources: [
+      { name: 'Solana JSON-RPC (getEpochInfo, getVoteAccounts)', url: 'https://solana.com/docs/rpc', license: 'öffentlich, ohne Anmeldung' },
+    ],
+    steps: [
+      'Zwei Aufrufe gegen einen öffentlichen Solana-Knoten holen den Stand der Epoche und alle Vote-Konten. Ausgewertet werden beide Listen, die aktiven und die ausgefallenen — wer nur die aktiven nimmt, schönt die Statistik.',
+      'Der Nakamoto-Koeffizient ist die kleinste Zahl von Validatoren, deren Stake zusammen ein Drittel übersteigt. Ab diesem Anteil könnte eine Gruppe die Einigung der anderen blockieren, deshalb ist es die Kennzahl, die in der Debatte über Dezentralität zählt.',
+      'Gini und Lorenz-Kurve beschreiben dieselbe Verteilung noch einmal vollständig: alle Validatoren vom kleinsten zum größten, kumuliert.',
+      'Kommission wird zweimal gerechnet: ungewichtet über alle Betreiber und gewichtet nach Stake. Die Lücke zwischen beiden ist die eigentliche Aussage.',
+      'Vote-Credits werden auf den Stake bezogen (Credits je SOL, Median = 1,00), weil die rohen Credits seit der Umstellung auf stake-gewichtete Vergabe fast perfekt mit dem Stake korrelieren.',
+      'Gegenprobe: Dieselben Kennzahlen wurden unabhängig zweimal implementiert, in Python für die Dauerfassung und in JavaScript für diese Story. Beide Rechnungen kommen auf dieselben Werte.',
+    ],
+    caveats: [
+      'Gezählt werden Vote-Konten, nicht Betreiber. Ein Betreiber kann mehrere Konten führen, und mehrere Betreiber können im selben Rechenzentrum stehen. Die echte Konzentration ist damit höher als hier gemessen, nie niedriger.',
+      'Die Schnittstelle liefert nur Schlüssel, keine Namen, keine Standorte. Wer hinter einem Validator steckt und in welchem Land er läuft, bräuchte eine zweite Quelle.',
+      'Die Credits einer Epoche werden mit dem Stake von heute verglichen, nicht mit dem Stake während der Epoche. Für den Vergleich der Validatoren untereinander reicht das, für eine Aussage über Ausfallzeiten nicht.',
+      'Ein Validator meldet als Epochennummer 18.446.744.073.709.551.615, also einen Zahlenüberlauf; einige Konten haben keinen Eintrag für die laufende Epoche. Beides wird verworfen statt stillschweigend mitgerechnet.',
+      'Keine Renditen, keine Kurse, keine Empfehlung. Erträge hängen von Inflationsplan, MEV und Ausfallzeiten ab; wer sie ohne diese drei beziffert, erfindet Zahlen.',
+      'Momentaufnahme eines Abrufs. Die Zahlen ändern sich mit jeder Epoche, also etwa alle zwei Tage.',
+    ],
+  },
 ]
 
 export default werkstatt

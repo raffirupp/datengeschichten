@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-11-23",
     "sourceNote": "DAWUM (ODbL)",
     "codes": [
       "BB",
@@ -3556,6 +3556,21 @@
             "Freie Wähler": 9,
             "CSU": 36
           }
+        },
+        {
+          "date": "2026-11-14",
+          "institute": "Civey",
+          "results": {
+            "Sonstige": 4,
+            "SPD": 7,
+            "FDP": 2,
+            "Grüne": 14,
+            "Linke": 4,
+            "AfD": 20,
+            "Freie Wähler": 10,
+            "BSW": 3,
+            "CSU": 36
+          }
         }
       ],
       "trend": [
@@ -5111,6 +5126,18 @@
             "FDP": 2,
             "Linke": 3.3
           }
+        },
+        {
+          "date": "2026-11-14",
+          "values": {
+            "SPD": 7,
+            "Grüne": 14,
+            "AfD": 20,
+            "Freie Wähler": 10,
+            "CSU": 36,
+            "FDP": 2,
+            "Linke": 4
+          }
         }
       ]
     },
@@ -5150,19 +5177,6 @@
         ]
       },
       "polls": [
-        {
-          "date": "2019-11-20",
-          "institute": "Infratest dimap",
-          "results": {
-            "Sonstige": 7,
-            "SPD": 16,
-            "FDP": 5,
-            "Grüne": 23,
-            "Linke": 17,
-            "AfD": 14,
-            "CDU": 18
-          }
-        },
         {
           "date": "2019-12-03",
           "institute": "Forsa",
@@ -6550,24 +6564,13 @@
       ],
       "trend": [
         {
-          "date": "2019-11-20",
-          "values": {
-            "SPD": 16,
-            "Grüne": 23,
-            "Linke": 17,
-            "AfD": 14,
-            "CDU": 18,
-            "FDP": 5
-          }
-        },
-        {
           "date": "2019-12-03",
           "values": {
             "SPD": 16,
-            "Grüne": 23.7,
+            "Grüne": 24,
             "Linke": 17,
-            "AfD": 11.8,
-            "CDU": 17.3,
+            "AfD": 11,
+            "CDU": 17,
             "FDP": 5
           }
         },
@@ -7661,20 +7664,6 @@
       },
       "polls": [
         {
-          "date": "2019-11-19",
-          "institute": "Infratest dimap",
-          "results": {
-            "Sonstige": 5,
-            "SPD": 25,
-            "FDP": 5,
-            "Grüne": 12,
-            "Linke": 12,
-            "AfD": 22,
-            "BVB/FW": 5,
-            "CDU": 14
-          }
-        },
-        {
           "date": "2020-02-26",
           "institute": "Forsa",
           "results": {
@@ -8428,18 +8417,6 @@
         }
       ],
       "trend": [
-        {
-          "date": "2019-11-19",
-          "values": {
-            "SPD": 25,
-            "Grüne": 12,
-            "Linke": 12,
-            "AfD": 22,
-            "CDU": 14,
-            "BVB/FW": 5,
-            "FDP": 5
-          }
-        },
         {
           "date": "2020-02-26",
           "values": {
@@ -9717,19 +9694,6 @@
       },
       "polls": [
         {
-          "date": "2019-11-18",
-          "institute": "Trend Research Hamburg",
-          "results": {
-            "Sonstige": 4,
-            "SPD": 32,
-            "FDP": 7,
-            "Grüne": 23,
-            "Linke": 12,
-            "AfD": 8,
-            "CDU": 13
-          }
-        },
-        {
           "date": "2019-12-17",
           "institute": "Infratest dimap",
           "results": {
@@ -10229,17 +10193,6 @@
         }
       ],
       "trend": [
-        {
-          "date": "2019-11-18",
-          "values": {
-            "SPD": 32,
-            "Grüne": 23,
-            "Linke": 12,
-            "AfD": 8,
-            "CDU": 13,
-            "FDP": 7
-          }
-        },
         {
           "date": "2019-12-17",
           "values": {
@@ -14309,6 +14262,19 @@
             "BSW": 3,
             "CDU": 22
           }
+        },
+        {
+          "date": "2026-11-19",
+          "institute": "Infratest dimap",
+          "results": {
+            "Sonstige": 7,
+            "SPD": 27,
+            "FDP": 4,
+            "Grüne": 15,
+            "Linke": 5,
+            "AfD": 21,
+            "CDU": 21
+          }
         }
       ],
       "trend": [
@@ -14900,6 +14866,17 @@
             "CDU": 22,
             "FDP": 5,
             "Linke": 6
+          }
+        },
+        {
+          "date": "2026-11-19",
+          "values": {
+            "SPD": 27,
+            "Grüne": 15,
+            "AfD": 21,
+            "CDU": 21,
+            "FDP": 4,
+            "Linke": 5
           }
         }
       ]

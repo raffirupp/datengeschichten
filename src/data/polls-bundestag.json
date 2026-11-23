@@ -31,62 +31,10 @@
         "name": "Bündnis für soziale Gerechtigkeit und wirtschaftliche Vernunft"
       }
     ],
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-11-23",
     "sourceNote": "DAWUM (ODbL)"
   },
   "polls": [
-    {
-      "date": "2019-11-16",
-      "institute": "Forsa",
-      "results": {
-        "Sonstige": 8,
-        "CDU/CSU": 26,
-        "SPD": 15,
-        "FDP": 9,
-        "Grüne": 19,
-        "Linke": 10,
-        "AfD": 13
-      }
-    },
-    {
-      "date": "2019-11-16",
-      "institute": "Verian (Emnid)",
-      "results": {
-        "Sonstige": 6,
-        "CDU/CSU": 27,
-        "SPD": 17,
-        "FDP": 8,
-        "Grüne": 18,
-        "Linke": 10,
-        "AfD": 14
-      }
-    },
-    {
-      "date": "2019-11-18",
-      "institute": "INSA",
-      "results": {
-        "Sonstige": 5,
-        "CDU/CSU": 25,
-        "SPD": 15.5,
-        "FDP": 8.5,
-        "Grüne": 21,
-        "Linke": 10,
-        "AfD": 15
-      }
-    },
-    {
-      "date": "2019-11-19",
-      "institute": "Allensbach",
-      "results": {
-        "Sonstige": 5,
-        "CDU/CSU": 29.5,
-        "SPD": 14,
-        "FDP": 7.5,
-        "Grüne": 21.5,
-        "Linke": 8,
-        "AfD": 14.5
-      }
-    },
     {
       "date": "2019-11-23",
       "institute": "Forsa",
@@ -26273,82 +26221,117 @@
         "AfD": 28,
         "BSW": 3
       }
+    },
+    {
+      "date": "2026-11-17",
+      "institute": "YouGov",
+      "results": {
+        "Sonstige": 7,
+        "CDU/CSU": 19,
+        "SPD": 15,
+        "FDP": 5,
+        "Grüne": 15,
+        "Linke": 10,
+        "AfD": 29
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "institute": "Forsa",
+      "results": {
+        "Sonstige": 9,
+        "CDU/CSU": 21,
+        "SPD": 13,
+        "FDP": 4,
+        "Grüne": 16,
+        "Linke": 11,
+        "AfD": 26
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "institute": "INSA",
+      "results": {
+        "Sonstige": 6.5,
+        "CDU/CSU": 19,
+        "SPD": 14,
+        "FDP": 4.5,
+        "Grüne": 15,
+        "Linke": 9.5,
+        "AfD": 28,
+        "BSW": 3.5
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "institute": "Verian (Emnid)",
+      "results": {
+        "Sonstige": 6,
+        "CDU/CSU": 20,
+        "SPD": 14,
+        "FDP": 4,
+        "Grüne": 15,
+        "Linke": 10,
+        "AfD": 28,
+        "BSW": 3
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "institute": "INSA",
+      "results": {
+        "Sonstige": 7,
+        "CDU/CSU": 19,
+        "SPD": 14,
+        "FDP": 5,
+        "Grüne": 14,
+        "Linke": 10,
+        "AfD": 28,
+        "BSW": 3
+      }
     }
   ],
   "trend": [
     {
-      "date": "2019-11-16",
-      "values": {
-        "CDU/CSU": 26.4,
-        "SPD": 15.9,
-        "Grüne": 18.6,
-        "AfD": 13.4,
-        "FDP": 8.6,
-        "Linke": 10
-      }
-    },
-    {
-      "date": "2019-11-18",
-      "values": {
-        "CDU/CSU": 25.8,
-        "SPD": 15.7,
-        "Grüne": 19.6,
-        "AfD": 14.1,
-        "FDP": 8.5,
-        "Linke": 10
-      }
-    },
-    {
-      "date": "2019-11-19",
-      "values": {
-        "CDU/CSU": 26.6,
-        "SPD": 15.4,
-        "Grüne": 20,
-        "AfD": 14.2,
-        "FDP": 8.3,
-        "Linke": 9.6
-      }
-    },
-    {
       "date": "2019-11-23",
       "values": {
-        "CDU/CSU": 26.7,
-        "SPD": 15,
-        "Grüne": 20.2,
-        "AfD": 13.7,
-        "FDP": 8.6,
-        "Linke": 9.3
+        "CDU/CSU": 26.9,
+        "SPD": 14.5,
+        "Grüne": 20.5,
+        "AfD": 13,
+        "FDP": 9,
+        "Linke": 9
       }
     },
     {
       "date": "2019-11-26",
       "values": {
-        "CDU/CSU": 26.7,
-        "SPD": 14.9,
-        "Grüne": 20.6,
-        "AfD": 13.8,
-        "FDP": 8.6,
-        "Linke": 9.4
+        "CDU/CSU": 26.8,
+        "SPD": 14.5,
+        "Grüne": 21.1,
+        "AfD": 13.4,
+        "FDP": 8.8,
+        "Linke": 9.2
       }
     },
     {
       "date": "2019-11-27",
       "values": {
         "CDU/CSU": 26.6,
-        "SPD": 14.6,
-        "Grüne": 20.8,
-        "AfD": 14,
-        "FDP": 8.3,
-        "Linke": 9.5
+        "SPD": 14.1,
+        "Grüne": 21.3,
+        "AfD": 13.8,
+        "FDP": 8.4,
+        "Linke": 9.4
       }
     },
     {
       "date": "2019-11-29",
       "values": {
-        "CDU/CSU": 26.6,
-        "SPD": 14.3,
-        "Grüne": 21.2,
-        "AfD": 14,
+        "CDU/CSU": 26.7,
+        "SPD": 13.9,
+        "Grüne": 21.7,
+        "AfD": 13.8,
         "FDP": 8.1,
         "Linke": 9.5
       }
@@ -26357,41 +26340,41 @@
       "date": "2019-11-30",
       "values": {
         "CDU/CSU": 26.9,
-        "SPD": 14.4,
-        "Grüne": 21.2,
-        "AfD": 13.8,
-        "FDP": 8.1,
-        "Linke": 9.2
+        "SPD": 14.1,
+        "Grüne": 21.5,
+        "AfD": 13.7,
+        "FDP": 8,
+        "Linke": 9.1
       }
     },
     {
       "date": "2019-12-02",
       "values": {
-        "CDU/CSU": 26.8,
-        "SPD": 14.2,
-        "Grüne": 21.3,
-        "AfD": 14,
+        "CDU/CSU": 26.9,
+        "SPD": 14,
+        "Grüne": 21.5,
+        "AfD": 13.9,
         "FDP": 8.1,
-        "Linke": 9.2
+        "Linke": 9.1
       }
     },
     {
       "date": "2019-12-03",
       "values": {
         "CDU/CSU": 26.9,
-        "SPD": 14.2,
-        "Grüne": 21.3,
-        "AfD": 14.1,
+        "SPD": 14,
+        "Grüne": 21.4,
+        "AfD": 14,
         "FDP": 8.2,
-        "Linke": 9.1
+        "Linke": 9
       }
     },
     {
       "date": "2019-12-05",
       "values": {
-        "CDU/CSU": 26.7,
-        "SPD": 14,
-        "Grüne": 21.5,
+        "CDU/CSU": 26.6,
+        "SPD": 13.8,
+        "Grüne": 21.6,
         "AfD": 14.2,
         "FDP": 8.3,
         "Linke": 8.9
@@ -26411,7 +26394,7 @@
     {
       "date": "2019-12-09",
       "values": {
-        "CDU/CSU": 27.2,
+        "CDU/CSU": 27.1,
         "SPD": 13.7,
         "Grüne": 21.4,
         "AfD": 14.2,
@@ -42990,6 +42973,42 @@
         "FDP": 4.4,
         "Linke": 10.2,
         "BSW": 3.1
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "values": {
+        "CDU/CSU": 19.9,
+        "SPD": 13.8,
+        "Grüne": 15.4,
+        "AfD": 27.6,
+        "FDP": 4.4,
+        "Linke": 10.2,
+        "BSW": 3.2
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "values": {
+        "CDU/CSU": 19.9,
+        "SPD": 13.8,
+        "Grüne": 15.3,
+        "AfD": 27.7,
+        "FDP": 4.4,
+        "Linke": 10.2,
+        "BSW": 3.2
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "values": {
+        "CDU/CSU": 19.8,
+        "SPD": 13.8,
+        "Grüne": 15.2,
+        "AfD": 27.7,
+        "FDP": 4.4,
+        "Linke": 10.2,
+        "BSW": 3.2
       }
     }
   ]
